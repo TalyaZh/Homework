@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="stylesheet" href="./css/index.css" />
+		<link
+			rel="shortcut icon"
+			href="./icons/nike-favicon-48x48.ico"
+			type="image/x-con"
+		/>
+		<script src="./js/index.js" type="module"></script>
+		<title>Nike Footware</title>
+	</head>
+	<body class="page__body">
+		<header class="header">
+			<div class="container header__container">
+				<button
+					class="burger header__burger"
+					aria-label="Open menu"
+					aria-expanded="false"
+					aria-controls="header__menu"
+				>
+					<svg width="48" height="24">
+						<use
+							class="burger__icon-menu"
+							href="./icons/sprite.svg#category"
+						></use>
+					</svg>
+				</button>
+				<nav class="menu header__menu" id="header__menu" aria-label="Main menu">
+					<ul class="menu__list">
+						<li class="menu__item">
+							<a class="menu__link" href="#new-arrival">New Arrival</a>
+						</li>
+						<li class="menu__item">
+							<a class="menu__link" href="#men">Men</a>
+						</li>
+						<li class="menu__item">
+							<a class="menu__link" href="#women">Women</a>
+						</li>
+						<li class="menu__item">
+							<a class="menu__link" href="#kids">Kids</a>
+						</li>
+					</ul>
+				</nav>
+				<a class="logo header__logo" href="#">
+					<img
+						class="logo__img"
+						src="./icons/logo-icon.svg"
+						width="80"
+						height="31"
+						alt="Nike logo"
+					/>
+				</a>
+				<div class="header__controls">
+					<div class="header__actions">
+						<button
+							class="header__actions-button"
+							title="Search"
+							aria-label="Search"
+						>
+							<svg width="24" height="24">
+								<use
+									class="header__actions-icon"
+									href="./icons/sprite.svg#search"
+								></use>
+							</svg>
+						</button>
+						<button
+							class="header__actions-button"
+							title="Account"
+							aria-label="Account"
+						>
+							<svg width="24" height="24">
+								<use
+									class="header__actions-icon"
+									href="./icons/sprite.svg#account"
+								></use>
+							</svg>
+						</button>
+						<button
+							class="header__actions-button"
+							title="Shopping-bag"
+							aria-label="Shopping-bag"
+						>
+							<svg width="24" height="24">
+								<use
+									class="header__actions-icon"
+									href="./icons/sprite.svg#shopping-bag"
+								></use>
+							</svg>
+						</button>
+					</div>
+				</div>
+			</div>
+		</header>
+	</body>
+</html>
