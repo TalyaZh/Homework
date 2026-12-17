@@ -1,0 +1,10 @@
+.header__burger {
+	margin-right: 40px;
+}
+
+@media (width <= 1280px) {
+	/* меню уезжает в оффканвас/дропдаун, но лого остаётся по центру */
+	.header__burger {
+		margin-right: 15px;
+	}
+}

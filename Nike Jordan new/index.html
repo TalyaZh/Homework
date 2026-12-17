@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="stylesheet" href="./css/index.css" />
+		<link
+			rel="shortcut icon"
+			href="./icons/nike-favicon-48x48.ico"
+			type="image/x-con"
+		/>
+		<script src="./js/index.js" type="module"></script>
+		<title>Nike Footware</title>
+	</head>
+	<body class="page__body">
+		<header class="header">
+			<div class="container header__container">
+				<button
+					class="button burger header__burger"
+					aria-label="Open menu"
+					aria-expanded="false"
+					aria-controls="header__menu"
+				>
+					<svg width="48" height="24">
+						<use
+							class="burger__icon-menu"
+							href="./icons/sprite.svg#category"
+						></use>
+					</svg>
+				</button>
+				<nav class="menu header__menu" id="header__menu" aria-label="Main menu">
+					<ul class="menu__list">
+						<li class="menu__item">
+							<a class="link menu__link" href="#new-arrival">New Arrival</a>
+						</li>
+						<li class="menu__item">
+							<a class="link menu__link" href="#men">Men</a>
+						</li>
+						<li class="menu__item">
+							<a class="link menu__link" href="#women">Women</a>
+						</li>
+						<li class="menu__item">
+							<a class="link menu__link" href="#kids">Kids</a>
+						</li>
+					</ul>
+				</nav>
+				<a class="logo header__logo" href="#">
+					<img
+						class="logo__img"
+						src="./icons/logo-icon.svg"
+						width="80"
+						height="31"
+						alt="Nike logo"
+					/>
+				</a>
+				<div class="header__controls">
+					<div class="header__actions">
+						<button
+							class="button header__actions-button"
+							title="Search"
+							aria-label="Search"
+						>
+							<svg width="24" height="24">
+								<use
+									class="header__actions-icon"
+									href="./icons/sprite.svg#search"
+								></use>
+							</svg>
+						</button>
+						<button
+							class="button header__actions-button"
+							title="Account"
+							aria-label="Account"
+						>
+							<svg width="24" height="24">
+								<use
+									class="header__actions-icon"
+									href="./icons/sprite.svg#account"
+								></use>
+							</svg>
+						</button>
+						<button
+							class="button header__actions-button"
+							title="Shopping-bag"
+							aria-label="Shopping-bag"
+						>
+							<svg width="24" height="24">
+								<use
+									class="header__actions-icon shopping-bag"
+									href="./icons/sprite.svg#shopping-bag"
+								></use>
+							</svg>
+						</button>
+					</div>
+				</div>
+			</div>
+		</header>
+		<main class="main">
+			<section class="hero">
+				<div class="container hero__container">
+					<picture>
+						<source srcset="./images/color-wheel-img.webp" type="image/webp" />
+						<img
+							class="hero__wheel"
+							src="./images/color-wheel-img.png"
+							width="156"
+							height="491"
+							alt="Color selection wheel"
+						/>
+					</picture>
+					<div class="hero__product">
+						<picture>
+							<source
+								srcset="./images/hero-product-img.webp"
+								type="image/webp"
+							/>
+							<img
+								class="hero__product-shoe"
+								src="./images/hero-product-img.png"
+								width="623"
+								height="477"
+								alt="Nike running shoe"
+							/>
+						</picture>
+						<picture>
+							<source srcset="./images/hero-line-img.webp" type="image/webp" />
+							<img
+								class="hero__product-line"
+								src="./images/hero-line-img.png"
+								width="561"
+								height="38"
+								alt="Oval line"
+							/>
+						</picture>
+					</div>
+					<div class="hero__shoe-information">
+						<h2 class="hero__shoe-title">AIR JORDAN 1 RETRO HIGH OG</h2>
+						<div class="hero__price-size">
+							<div class="hero__price-details">
+								<div class="hero__shoe-price">$275</div>
+								<div class="hero__shoe-details">
+									<a class="button hero__button button__ascending-arrow link" href="#">
+										<span>More Details</span>
+										<img
+											class="ascending-arrow"
+											src="./icons/ascending-arrow-icon.svg"
+											width="24"
+											height="24"
+											alt="Ascending arrow"
+										/>
+									</a>
+								</div>
+							</div>
+							<div class="hero__size-selection">
+								<div class="hero__size">Size</div>
+								<div class="hero__size-list">41</div>
+								<button
+									class="hero__down-arrow"
+									title="List-expansion-arrow"
+									aria-label="List-expansion-arrow"
+								>
+									<svg width="32" height="32">
+										<use
+											class="hero__actions-icon down-arrow"
+											href="./icons/sprite.svg#down-arrow"
+										></use>
+									</svg>
+								</button>
+								<button
+									class="header__actions-button"
+									title="Shopping-bag"
+									aria-label="Shopping-bag"
+								>
+									<svg width="24" height="24">
+										<use
+											class="header__actions-icon shopping-bag"
+											href="./icons/sprite.svg#shopping-bag"
+										></use>
+									</svg>
+								</button>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+		</main>
+	</body>
+</html>

@@ -1,0 +1,107 @@
+.hero__container {
+	display: grid;
+	grid-template-columns: 156px 623px 1fr; /* колесо / продукт / описание */
+	padding-top: 190px;
+	column-gap: 0;
+}
+
+.hero__wheel {
+	grid-column: 1;
+	justify-self: start;
+}
+
+.hero__product {
+	grid-column: 2;
+	justify-self: start; /* вплотную к колесу */
+	margin-left: -30px;
+}
+
+.hero__product-shoe {
+	transform: translateX(-35px);
+}
+
+.hero__product-line {
+	transform: translate(25px, -30px);
+	width: 561px;
+}
+
+.hero__shoe-information {
+	grid-column: 3;
+	display: flex;
+	flex-direction: column;
+	padding-top: 116px;
+}
+
+.hero__shoe-title {
+	/* margin-top: 16px; */
+	/* margin-right: 119px; */
+	max-width: 500px;
+	font-family: var(--font8);
+	font-weight: 700;
+	font-style: italic;
+	font-size: 48px;
+	line-height: 100%;
+	letter-spacing: 0.16em;
+	margin-bottom: 32px;
+}
+
+.hero__price-size {
+	display: flex;
+}
+
+.hero__price-details {
+	display: flex;
+	flex-direction: column;
+	gap: 32px;
+	margin-right: 164px;
+}
+
+.hero__shoe-price {
+	font-family: var(--font5);
+	font-weight: 900;
+	font-size: 36px;
+	line-height: 100%;
+}
+
+.hero__shoe-details {
+	font-family: var(--font-family);
+	font-weight: 400;
+	font-size: 12px;
+	line-height: 0%;
+}
+
+.hero__size-selection {
+	display: flex;
+	align-items: center;
+	height: fit-content;
+}
+
+.hero__size {
+	font-family: var(--font-family);
+	font-weight: 400;
+	font-size: 16px;
+	margin-right: 19px;
+}
+
+.hero__size-list {
+	font-family: var(--font5);
+	font-weight: 900;
+	font-size: 36px;
+	margin-right: -4px;
+}
+
+.hero__down-arrow {
+	transform: translateY(-2px);
+	margin-right: 32px;
+}
+
+.button__ascending-arrow {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	border: 1px solid var(--main-color);
+	border-radius: 36px;
+	width: 131px;
+	height: 36px;
+	padding: 12px;
+}

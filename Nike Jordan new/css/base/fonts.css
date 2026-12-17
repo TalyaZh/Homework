@@ -1,0 +1,109 @@
+@font-face {
+	font-family: Futura-Black;
+	src:
+		local("Futura-Black"),
+		local("Futura Black"),
+		url("../../fonts/Futura-Black.woff2") format("woff2");
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: FuturaBT-BoldItalic;
+	src:
+		local("FuturaBT-BoldItalic"),
+		local("FuturaBT BoldItalic"),
+		url("../../fonts/FuturaBT-BoldItalic.woff2") format("woff2");
+	font-weight: 700;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: FuturaBk-BT;
+	src:
+		local("FuturaBk-BT"),
+		local("FuturaBk BT"),
+		url("../../fonts/FuturaBk-BT.woff2") format("woff2");
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: FuturaXBlkCnIt-BT;
+	src:
+		local("FuturaXBlkCnIt-BT"),
+		local("FuturaXBlkCnIt BT"),
+		url("../../fonts/FuturaXBlkCnIt-BT.woff2") format("woff2");
+	font-weight: 300;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: FuturaHv-BT;
+	src:
+		local("FuturaHv-BT"),
+		local("FuturaHv BT"),
+		url("../../fonts/FuturaHv-BT.woff2") format("woff2");
+	font-weight: 300;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: FuturaLtCn-BT;
+	src:
+		local("FuturaLtCn-BT"),
+		local("FuturaLtCn BT"),
+		url("../../fonts/FuturaLtCn-BT.woff2") format("woff2");
+	font-weight: 300;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: FuturaMd-BT;
+	src:
+		local("FuturaMd-BT"),
+		local("FuturaMd BT"),
+		url("../../fonts/FuturaMd-BT.woff2") format("woff2");
+	font-weight: 700;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: Futura-LT;
+	src:
+		local("Futura-LT"),
+		local("Futura LT"),
+		url("../../fonts/Futura-LT.woff2") format("woff2");
+	font-weight: 300;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: FuturaLT-Bold;
+	src:
+		local("FuturaLT-Bold"),
+		local("FuturaLT Bold"),
+		url("../../fonts/FuturaLT-Bold.woff2") format("woff2");
+	font-weight: 300;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: Inter-Regular;
+	src:
+		local("Inter-Regular"),
+		local("Inter Regular"),
+		url("../../fonts/Inter-Regular.woff2") format("woff2");
+	font-weight: 300;
+	font-style: normal;
+	font-display: swap;
+}
